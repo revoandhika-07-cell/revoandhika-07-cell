@@ -1,7 +1,7 @@
 ### Hi, I'm Revo Andhika Prastyo 👋
 
 **Embedded Systems, IoT & Full-Stack Telemetry Developer**  
-📍 Malang, East Java, Indonesia | 🎓 D4 B.Appl.Sc. in Electronic Systems Engineering Technology (D4)
+📍 Malang, East Java, Indonesia | 🎓 B.Appl.Sc. in Electronic Systems Engineering Technology (D4)
 
 I engineer end-to-end connected systems—bridging embedded firmware, optical/biomedical sensors, and real-time web applications. My focus is building reliable hardware-to-cloud telemetry platforms with deterministic signal processing, low-latency communication, and clean user interfaces.
 
@@ -26,6 +26,7 @@ I engineer end-to-end connected systems—bridging embedded firmware, optical/bi
 
 ### 📫 Connect With Me
 
-* **LinkedIn:** [linkedin.com/in/username-linkedin-anda](https://linkedin.com)
-* **Email:** [revoandhika07@gmail.com](mailto:email.anda@gmail.com)
+### 📫 Connect With Me
+
+* **Email:** [revoandhika07@gmail.com](mailto:revoandhika07@gmail.com)
 * **GitHub:** [github.com/revoandhika-07-cell](https://github.com/revoandhika-07-cell)
